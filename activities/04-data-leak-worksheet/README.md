@@ -1,16 +1,16 @@
 # Data Leak Worksheet
 
-> **Course:** Google Cybersecurity Certificate — asset, threat & vulnerability track (NIST SP 800-53 access control)
+> **Course:** Google Cybersecurity Certificate: asset, threat & vulnerability track (NIST SP 800-53 access control)
 > **Activity type:** Coursera activity template · **Framework applied:** NIST SP 800-53: AC-6 (Least Privilege)
 > **Completed file:** [Data-Leak-Worksheet-Completed.docx](Data-Leak-Worksheet-Completed.docx)
 
 ## What this activity is
 
-This worksheet walks through a real access-control failure and asks you to trace it back to the specific NIST SP 800-53 control it violates, then recommend a fix and justify why that fix actually closes the gap — not just "add more security," but a specific control mapped to a specific cause.
+This worksheet walks through a real access-control failure and asks you to trace it back to the specific NIST SP 800-53 control it violates, then recommend a fix and justify why that fix actually closes the gap, not just "add more security," but a specific control mapped to a specific cause.
 
 ## The scenario
 
-A sales manager shared access to a folder of internal-only documents with their team during a meeting. The folder held files about an unannounced product, plus customer analytics and promotional materials. After the meeting, the manager never revoked that access — but did warn the team to wait for approval before sharing the promotional materials externally.
+A sales manager shared access to a folder of internal-only documents with their team during a meeting. The folder held files about an unannounced product, plus customer analytics and promotional materials. After the meeting, the manager never revoked that access, but did warn the team to wait for approval before sharing the promotional materials externally.
 
 Later, on a video call with a business partner, a sales rep forgot that warning. Intending to share a link to just the promotional materials, the rep accidentally shared the link to the **internal folder** instead. The business partner, assuming it was the promotional content, posted the link on their company's social media page.
 
@@ -26,7 +26,7 @@ Later, on a video call with a business partner, a sales rep forgot that warning.
 
 ## Why the fix targets the *access grant*, not the mistake
 
-It would be easy to write this up as "the rep should have been more careful with links" — but that treats a predictable human error as the root cause, when the actual root cause is a control failure: the team never should have had standing access to internal-only files for a task that only needed the promotional subset. A least-privilege fix (a scoped folder, time-limited access) means the *same human mistake* — sharing the wrong link — stops being catastrophic, because there's no longer a sensitive internal folder sitting behind that link. That's the difference between a recommendation that reduces one specific incident's odds and one that closes the underlying gap.
+It would be easy to write this up as "the rep should have been more careful with links", but that treats a predictable human error as the root cause, when the actual root cause is a control failure: the team never should have had standing access to internal-only files for a task that only needed the promotional subset. A least-privilege fix (a scoped folder, time-limited access) means the *same human mistake*, sharing the wrong link, stops being catastrophic, because there's no longer a sensitive internal folder sitting behind that link. That's the difference between a recommendation that reduces one specific incident's odds and one that closes the underlying gap.
 
 ---
 

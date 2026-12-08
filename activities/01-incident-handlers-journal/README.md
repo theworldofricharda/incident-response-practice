@@ -1,18 +1,18 @@
 # Document an Incident with an Incident Handler's Journal
 
-> **Course:** Google Cybersecurity Certificate — Course 6, *Sound the Alarm: Detection and Response* · Module 1
+> **Course:** Google Cybersecurity Certificate: Course 6, *Sound the Alarm: Detection and Response* · Module 1
 > **Activity type:** Graded portfolio assignment (5 points) · **Format:** Incident handler's journal (DOCX)
 > **Completed file:** [Incident-Handlers-Journal-Completed.docx](Incident-Handlers-Journal-Completed.docx)
 
 ## What this activity is
 
-An incident handler's journal is exactly what it sounds like — a running, dated log an analyst keeps while working an incident, so the reasoning and timeline survive past the moment the alert fires. This activity asks for one properly structured entry: a date and entry number, a short description, any tools used, the **5 W's** of the incident, and a space for open questions.
+An incident handler's journal is exactly what it sounds like: a running, dated log an analyst keeps while working an incident, so the reasoning and timeline survive past the moment the alert fires. This activity asks for one properly structured entry: a date and entry number, a short description, any tools used, the **5 W's** of the incident, and a space for open questions.
 
 ## The scenario
 
 A small U.S. health care clinic was hit on a Tuesday at 9:00 a.m. A phishing email carrying a malicious attachment led to ransomware being deployed, encrypting the clinic's files. The attackers left a ransom note demanding payment for the decryption key.
 
-## Entry 1 — as recorded
+## Entry 1: as recorded
 
 | Field | Content |
 |---|---|
@@ -24,15 +24,15 @@ A small U.S. health care clinic was hit on a Tuesday at 9:00 a.m. A phishing ema
 | **When** | The incident occurred on Tuesday at 9:00 a.m. |
 | **Where** | The incident occurred on the clinic's internal computer network, beginning with a compromised staff email account. |
 | **Why** | The incident happened because an employee opened a malicious email attachment, and the clinic's email filtering and/or security awareness training did not stop the phishing message from reaching and deceiving the employee. |
-| **Additional notes** | It is not yet confirmed whether the ransomware spread beyond the initially affected workstation, or whether patient data (protected health information) was accessed before encryption — this should be confirmed early given the clinic's HIPAA breach-notification obligations. |
+| **Additional notes** | It is not yet confirmed whether the ransomware spread beyond the initially affected workstation, or whether patient data (protected health information) was accessed before encryption. This should be confirmed early given the clinic's HIPAA breach-notification obligations. |
 
 ## Why I flagged HIPAA in the notes
 
-The scenario doesn't ask for it explicitly, but the target is a **health care clinic**, and ransomware that encrypts files typically means an attacker had read/write access to the file system first — which raises the question of whether patient records were also viewed or copied before encryption. A U.S. clinic has breach-notification obligations under HIPAA that kick in fast, so flagging that gap as an open question (rather than assuming "just encryption, no exfiltration") is the kind of thing a real incident handler would want on record from entry 1, not added later.
+The scenario doesn't ask for it explicitly, but the target is a **health care clinic**, and ransomware that encrypts files typically means an attacker had read/write access to the file system first, which raises the question of whether patient records were also viewed or copied before encryption. A U.S. clinic has breach-notification obligations under HIPAA that kick in fast, so flagging that gap as an open question (rather than assuming "just encryption, no exfiltration") is the kind of thing a real incident handler would want on record from entry 1, not added later.
 
 ## Template note
 
-The source template includes six identical entry tables so a handler can log multiple entries over time. Only **Entry 1** was required by this activity, so entries 2–6 are left as blank templates in the completed file, matching the original design.
+The source template includes six identical entry tables so a handler can log multiple entries over time. Only **Entry 1** was required by this activity, so entries 2-6 are left as blank templates in the completed file, matching the original design.
 
 ---
 
